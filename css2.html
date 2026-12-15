@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>CSS Background and Link Styling</title>
+
+<style>
+
+/* Page background */
+body {
+    font-family: Arial;
+    background-image: url("background2.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    margin: 20px;
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+    color: darkblue;
+}
+
+/* Paragraph */
+p {
+    font-size: 18px;
+    color: darkgreen;
+}
+
+/* Background repetition */
+.box {
+    background-image: url("element2.jpg");
+    background-repeat: repeat-x;
+    background-color: lightyellow;
+    border: 2px solid black;
+    padding: 30px;
+    margin: 20px;
+    height: 120px;
+}
+
+/* Link styles */
+a:link {
+    color: blue;
+    text-decoration: none;
+}
+
+a:visited {
+    color: purple;
+}
+
+a:active {
+    color: red;
+}
+
+a:hover {
+    color: orange;
+    text-decoration: underline;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>ITCPS College Bookstore</h1>
+
+<p>
+Welcome to ITCPS College Bookstore.
+Here you can explore different engineering books.
+</p>
+
+<h2>Background Image Repetition</h2>
+
+<div class="box">
+<h3>
+<a href="Untitled.html">Welcome to our Bookstore!</a>
+</h3>
+<p>Background image is repeated horizontally.</p>
+</div>
+
+<h2>CSS Link Styling</h2>
+
+<p>Click the following links to explore:</p>
+
+<ul>
+<li><a href="https://www.google.com" target="_blank">Google</a></li>
+
+<li><a href="https://www.wikipedia.org" target="_blank">Wikipedia</a></li>
+
+<li><a href="https://www.amazon.in" target="_blank">Amazon</a></li>
+</ul>
+
+</body>
+</html>
